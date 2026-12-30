@@ -2,10 +2,10 @@
 
 **Full dashboard: https://priyanshubawse13.github.io/crypto-paper-bot/**
 
-Last run: Dec 30 12:02 AM Chicago. Paper money only, longs + shorts, $100 start each.
+Last run: Dec 30 09:59 AM Chicago. Paper money only, longs + shorts, $100 start each.
 
 | Version | Equity | Trades | Open |
 |---|---|---|---|
 | v3_main | $100.00 (+0.00%) | 0 | 0 |
-| v3_no_rotation | $99.41 (-0.59%) | 10 | 1 |
+| v3_no_rotation | $99.70 (-0.30%) | 10 | 1 |
 | v2_main | $98.42 (-1.58%) | 6 | 0 |
